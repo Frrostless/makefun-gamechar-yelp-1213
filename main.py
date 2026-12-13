@@ -1,8 +1,9 @@
 import os
 
 # Game character Yelp review entry: writes one review line to entry.txt.
+# Final version (v5).
 
-ENTRY = "★☆☆☆☆ He lowered the difficulty mid-boss, won, and told his friends the fight was \"honestly kind of easy.\""
+ENTRY = "★☆☆☆☆ He spent two hours sculpting my cheekbones, then put a helmet on me for the remaining ninety hours."
 
 assert 1 <= len(ENTRY) <= 199, len(ENTRY)
 
