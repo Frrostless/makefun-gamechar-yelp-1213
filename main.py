@@ -2,7 +2,7 @@ import os
 
 # Game character Yelp review entry: writes one review line to entry.txt.
 
-ENTRY = "★☆☆☆☆ I carry 300 wheels of cheese, fourteen brooms, and no antidote; he calls this \"being prepared.\""
+ENTRY = "★★☆☆☆ He named me after his ex, then got mad when the romance subplot \"felt weirdly personal.\""
 
 assert 1 <= len(ENTRY) <= 199, len(ENTRY)
 
